@@ -7,13 +7,13 @@
     "对不上就中止构建，绝不放行。"
   ],
   "node": {
-    "version": "24.20.0",
+    "version": "24.22.3",
     "sha256": {
-      "arm64": "40e5607e5ecb3db9192723776da2d75d966260fc74a7a9e731c1bd67dda96bc8",
-      "x64": "9e5b2644cf107befb6aefca676b96d3296bc10138096f022ed378d6233ed81f4"
+      "arm64": "ff6e17d4874b76d272212b908cc020d6e815fba5a6c7eaaa06add725840307fd",
+      "x64": "977614af0504c81045e7fd85596dbca0e5f951b96681516dadafedcca8c447f7"
     }
   },
   "dsh": {
-    "version": "0.1.1-rc.2"
+    "version": "0.2.2-rc.1"
   }
 }
